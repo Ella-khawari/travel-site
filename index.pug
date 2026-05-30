@@ -1,0 +1,423 @@
+ html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name='viewport' content='width=device-width, initial-scale=1')
+        title MY TRAVEL SITE
+        link(rel="stylesheet" href="styles/normalize.css")
+        link(rel="stylesheet" href="styles/fontawesome.min.css")
+        link(rel="stylesheet" href="styles/solid.min.css")
+        link(rel="stylesheet" href="styles/brands.min.css")
+        link(rel="preconnect" href="https://fonts.googleapis.com")
+        link(rel="stylesheet" href="/node_modules/bxslider/dist/jquery.bxslider.css")
+        link(rel='stylesheet' href='node_modules/bootstrap/dist/css/bootstrap.min.css')
+        link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+        link(rel="stylesheet" href="node_modules/bxslider/dist/jquery.bxslider.min.css")
+        link(rel="stylesheet" href='node_modules/slick-carousel/slick/slick.css')
+        link(rel='stylesheet', href='/node_modules/slick-carousel/slick/slick-theme.css')
+        link(rel="stylesheet" href="my-style.css")
+        link(rel="stylesheet" href="Responsive.css")
+
+    script(src='node_modules/jquery/dist/jquery.min.js')
+    script(src='node_modules/bootstrap/dist/js/bootstrap.bundle.min.js')
+    script(src='node_modules/slick-carousel/slick/slick.min.js')
+    script(src='node_modules/slick-carousel/slick/slick.js')
+    script(src='my-scripts.js')
+    body
+
+        include navbar
+        main
+           .container-fluid
+               .row#main
+                   .col-5
+                       #frame19
+                           button.btn.btn-link.bg-white.text-decoration-none.rounded-4(type='button') Explore the world!
+                               i.fa-solid.fa-briefcase
+                           h1#main-text.pt-4
+                               | Travel
+                               br
+                               span  top destination
+                               br
+                               |  of the world
+                           p.py-2 Where adventure meets comfort. We create
+                               br
+                               |  unforgettable travel experiences
+                           button.btn.btn-primary.btn-signup.text-white.rounded-5.px-5.py-3(type='button') Get Started
+                           button.btn.btn-white.text-black.rounded-5.px-5.py-3.shadow-none#watch-demo(type='button')
+                               i.fa-solid.fa-play-circle
+                               |  Watch Demo
+                   .col-7
+                       img.img-thumbnail.border-0(
+                           alt="..."
+                           src="styles/pictures/main-background.png"
+                       )
+               #frame20.row
+                   .col-2
+                       a(href="https://www.expedia.com/")
+                           img(src="styles/pictures/Expedia.png")
+                   .col-2
+                       a(href="https://www.tripadvisor.com/")
+                           img(src="styles/pictures/Tripadvisor-Logo.png")
+                   .col-2
+                       a(href="https://www.booking.com/")
+                           img(src="styles/pictures/booking-logo.png")
+                   .col-2
+                       a(href="https://www.airbnb.com/")
+                           img(src="styles/pictures/airbnb-logo.png")
+                   .col-2
+                       a(href="https://www.orbitz.com/")
+                           img(src="styles/pictures/Orbitz-Logo.png")
+
+        #chat-bot.m-4
+           i.fa-solid.fa-comment-dots
+        #About-us
+            .container-fluid
+                .d-flex.flex-md-nowrap.frame25.my-5
+                    .title
+                        h6 WHAT WE SERVE
+                        h2.my-3
+                            | Top Values
+                            br
+                            | For You
+                        p
+                            | Embrace life's vastness,
+                            br
+                            | venture forth
+                    ul.ul.d-flex.flex-md-nowrap.mt-3
+                        li
+                            .service-box
+                                img(src='styles/pictures/90e1d4d861c606d4e84c86105624f09563524c09.png')
+                                h3.my-3 Lot of choices
+                                p
+                                    | Embrace life's vastness,
+                                    br
+                                    | venture forth
+                        li
+                            .service-box
+                                img(src='styles/pictures/4f9c3cb47abb873ffccf6152ff45c08513a04624.png')
+                                h3.my-3 Best Tour Guide
+                                p
+                                    | Embrace life's vastness,
+                                    br
+                                    | venture forth
+                        li
+                            .service-box
+                                img(src='styles/pictures/b105653fe23aaeb9acc42ff807a472a6770c81c8.png').my-3
+                                h3.my-3 Easy Booking
+                                p
+                                    | Embrace life's vastness,
+                                    br
+                                    | venture forth
+
+        #destination
+            .container-fluid
+                .title
+                    h6 choose your next destination
+                    h2.my-3 Explore top destination
+
+                #destinationList.d-flex.flex-md-nowrap
+                    .destinationItem.card.rounded-5.m-3
+                        .my-image-box
+                            .frame4001.d-flex.p-1
+                                i.fa-solid.fa-star.mx-1
+                                span.text-white 5.0
+                            img(src='styles/pictures/88a007a3864b4db8e79b65caa14bdc3a8e9040f7.jpg').card-img-top.rounded-5
+                        .card-body
+                            h5.card-title Cappadocia
+                            p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                        .card-footer.d-flex.justify-content-between.p-4.mb-1
+                            .text-footer
+                                p.card-text.my-0
+                                    | Machu Picchu, Peru
+                                    br
+                                    h5 $380
+                                    small  x 12 interest free
+                            a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                    .destinationItem.card.rounded-5.m-3
+                        .my-image-box
+                            .frame4001.d-flex.p-1
+                                i.fa-solid.fa-star.mx-1
+                                span.text-white 5.0
+                            img(src='styles/pictures/650bed494a7f628c5e9cfb9e5c72833fb68f4083.jpg').card-img-top.rounded-5
+                        .card-body
+                            h5.card-title Nice and Cannes
+                            p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                        .card-footer.d-flex.justify-content-between.p-4.mb-1
+                            .text-footer
+                                p.card-text.my-0
+                                    | French Riviera, France
+                                    br
+                                    h5 $300
+                                    small  x 12 interest free
+                            a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                    .destinationItem.card.rounded-5.m-3
+                        .my-image-box
+                            .frame4001.d-flex.p-1
+                                i.fa-solid.fa-star.mx-1
+                                span.text-white 5.0
+                            img(src='styles/pictures/e0ae445d2e649f75e7cca2713d6bbf218f28e871.jpg').card-img-top.rounded-5
+                        .card-body
+                            h5.card-title Seville
+                            p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                        .card-footer.d-flex.justify-content-between.p-4.mb-1
+                            .text-footer
+                                p.card-text.my-0
+                                    | Seville, Spain
+                                    br
+                                    h5 $280
+                                    small  x 12 interest free
+                            a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                    .destinationItem.card.rounded-5.m-3
+                        .my-image-box
+                            .frame4001.d-flex.p-1
+                                i.fa-solid.fa-star.mx-1
+                                span.text-white 5.0
+                            img(src='styles/pictures/4f80e8594142f598da632e1de232d3a9ed9e1c1d.jpg').card-img-top.rounded-5
+                        .card-body
+                            h5.card-title Nice and Cannes
+                            p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                        .card-footer.d-flex.justify-content-between.p-4.mb-1
+                            .text-footer
+                                p.card-text.my-0
+                                    | French Riviera, France
+                                    br
+                                    h5 $300
+                                    small  x 12 interest free
+                            a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                    .destinationItem.card.rounded-5.m-3
+                        .my-image-box
+                            .frame4001.d-flex.p-1
+                                i.fa-solid.fa-star.mx-1
+                                span.text-white 5.0
+                            img(src='styles/pictures/f5ec247d5e67941c89bbabeb525399bfb52106b7.jpg').card-img-top.rounded-5
+                        .card-body
+                            h5.card-title Seville
+                            p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                        .card-footer.d-flex.justify-content-between.p-4.mb-1
+                            .text-footer
+                                p.card-text.my-0
+                                    | Seville, Spain
+                                    br
+                                    h5 $280
+                                    small  x 12 interest free
+                            a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+
+            #part-5.my-5
+                .container-fluid
+                    .row
+                        .col-7.left-side
+                        .col-5.right-side
+                            .title
+                                h6 WE ARE THE BEST FOR YOU
+                                h2.my-3 Unlock Your Dream Destination
+                                p
+                                    | We are dedicated to making your journey of discovery truly unforgettable. Our team of passionate travel experts is here to assist you in finding the destination of your dreams.
+                            ul.ul.gy-3.gx-3.d-flex.flex-wrap.p-0
+                                li.text-center.my-4.mx-3
+                                    h3.mb-3 4k+
+                                    h5 Satisfied Customers
+                                li.text-center.my-4.mx-3
+                                    h3.mb-3 1000+
+                                    h5 Global Destinations
+                                li.text-center.my-4.mx-3
+                                    h3.mb-3 24/7
+                                    h5 Customer Support
+                                li.text-center.my-4.mx-3
+                                    h3.mb-3 100%
+                                    h5 Dedication
+
+            #Packages
+                .container-fluid
+                    #header-frame1404.d-flex
+                        .title
+                            h6 Top Destination
+                            h2.my-3 Explore top destination
+                        #header-packages.py-3.mt-4
+                            ul.p-0
+                                li.mx-4
+                                    a.city.active(aria-current='page', href='#') City
+                                li.mx-4
+                                    a.mountain(href='#') Mountain
+                                li.mx-4
+                                    a.forest(href='#') Forest
+                                li.mx-4
+                                    a.island(href='#') Island
+                                li.mx-4
+                                    a.all(href='#') see all
+                    .d-flex.flex-md-wrap#exploring-list
+                        .packageItem.card.rounded-5.m-4.city
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/8ef442fe86cb42875138d6da18e74779825cc3f8.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Cappadocia
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | Machu Picchu, Peru
+                                        br
+                                        h5 $380
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                        .packageItem.card.rounded-5.m-4.mountain
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/4f80e8594142f598da632e1de232d3a9ed9e1c1d.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Nice and Cannes
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | French Riviera, France
+                                        br
+                                        h5 $300
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                        .packageItem.card.rounded-5.m-4.island
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/f5ec247d5e67941c89bbabeb525399bfb52106b7.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Seville
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | Seville, Spain
+                                        br
+                                        h5 $280
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                        .packageItem.card.rounded-5.m-4.city
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/d7294402b88f7c36eb31b9b4d2d5e7b217fb133c.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Cappadocia
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | Machu Picchu, Peru
+                                        br
+                                        h5 $380
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                        .packageItem.card.rounded-5.m-4.mountain
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/1a87bc333d26a3a4b180c3e9e5852d7a6113ae35.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Nice and Cannes
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | French Riviera, France
+                                        br
+                                        h5 $300
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+                        .packageItem.card.rounded-5.m-4.forest
+                            .my-image-box
+                                .frame4001.d-flex.p-1
+                                    i.fa-solid.fa-star.mx-1
+                                    span.text-white 5.0
+                                img(src='styles/pictures/d0ffbd6f8145f1eb44757bcb77320ac7ece4127d.jpg').card-img-top.rounded-5
+                            .card-body
+                                h5.card-title Seville
+                                p.card-text.my-3 Lorem Ipsum is simply dummy text of the printing and...see more
+                            .card-footer.d-flex.justify-content-between.p-4.mb-1
+                                .text-footer
+                                    p.card-text.my-0
+                                        | Seville, Spain
+                                        br
+                                        h5 $280
+                                        small  x 12 interest free
+                                a.btn.btn-primary.text-white.rounded-5.px-3.py-1.btn-seemore.d-flex.mt-1.mx-3#thisisatest(href='') see more
+
+            #experience
+                .container-fluid
+                    .row
+                        .col-5.right-side-experience
+                            .title
+                                h6 Our Experience
+                                h2.my-3 Crafting
+                                    br
+                                    | Unforgettable
+                                    br
+                                    | Adventures
+                                p.mt-md-4
+                                    | We excel in curating remarkable journeys, specializing in outdoor destinations around the globe. With a wealth of experience, we bring adventures to life and invite you to embark on your own. The call of nature awaits—begin your adventure today!
+                            ul.ul.gy-3.gx-3.d-flex.flex-wrap.p-0.mt-md-4
+                                li.text-center.mx-2
+                                    h3.mb-3 1,000+
+                                    h5 outdoor destinations
+                                li.text-center.mx-2
+                                    h3.mb-3 98%
+                                    h5 customer satisfaction
+                                li.text-center.mx-2
+                                    h3.mb-3 15%
+                                    h5 Years Of Experience
+                        .col-7.left-side-experience
+
+            #Expert-Tour-Guides
+                .container-fluid
+                    .row
+                        .col-5
+                            .title
+                                h2.my-3 Meet Our Expert Tour Guides
+                                p.mt-md-4
+                                   | Our journeys are enriched by our team of seasoned tour guides. Our guides bring your adventures to life with their expertise, passion
+                            .bg-expert.mt-5
+                                .frame4002.d-flex.p-1
+                                    i.fa-solid.fa-location-dot.mx-1
+                                    span.text-white Gramado, Brazil
+                                img(src='styles/pictures/3fc497fa4180b21fcc9b98f4c017fd9c8c34bb12.jpg').card-img-top.rounded-5
+                        .col-1
+                        .col-6
+                            ul.py-5
+                                li.d-flex
+                                   .frame-icon.col-1
+                                      i.fa-solid.fa-thumbs-up.mt-2
+                                   .frame5363
+                                      h5.mt-1.mb-3 Expertise
+                                      p Our guides are experts in their fields, ensuring in-depth knowledge and insights into every destination.
+                                hr.mb-5
+                                li.d-flex
+                                    .frame-icon.col-1
+                                        i.fa-solid.fa-heart.mt-2
+                                    .frame5363
+                                        h5.mt-1.mb-3 Passion
+                                        p They are passionate about travel, culture, and history, making your journey engaging and captivating.
+                                hr.mb-5
+                                li.d-flex
+                                    .frame-icon.col-1
+                                        i.fa-solid.fa-eject.mt-2
+                                    .frame5363
+                                        h5.mt-1.mb-3 Dedication
+                                        p Our guides are dedicated to providing exceptional service and ensuring your travel memories are truly unforgettable.
+
+            #Newsletter
+                 .container-fluid
+                    .newsletter
+                        h2.mb-3 Sign up to our newsletter
+                        p.px-5 Lorem ipsum dolor sit amet consectetur. Egestas et feugiat purus enim facilisi nunc blandit nullam.
+                        form.d-flex.mt-4
+                           input(type='text' placeholder='Enter Your email address' maxlength="30" minlength="8")#email
+                           input(type="submit" value="" name="send-btn").send-btn#send-btn
+                           i.fa-solid.fa-paper-plane
+            hr
+            include footer
+

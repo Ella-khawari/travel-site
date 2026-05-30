@@ -1,0 +1,25 @@
+html(lang="en")
+    head
+        title Create Your Own Chatbot
+        meta(charset='UTF-8')
+        meta(name='viewport' content='width=device-width')
+        link(rel="stylesheet" href="styles/fontawesome.min.css")
+        link(rel="stylesheet" href="styles/solid.min.css")
+        link(rel="stylesheet" href="styles/brands.min.css")
+        link(rel="stylesheet" href="bot-styles.css")
+
+    script(src='chat-bot-scripts.js')
+    script(src='node_modules/jquery/dist/jquery.min.js')
+    body
+        .card
+            #header
+                h1 Chatter box!
+            #message-section
+                #bot.message
+                    span#bot-response Hello.. I&apos;m listening! Go on..
+            #input-section
+                input#input(type='text' placeholder='Type a message' autocomplete='off' autofocus='autofocus')
+                button.send(onclick='sendMessage()')
+                    .circle
+                       i.fa-solid.fa-paper-plane
+

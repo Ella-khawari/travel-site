@@ -1,0 +1,47 @@
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name='viewport' content='width=device-width, initial-scale=1')
+        title MY TRAVEL SITE
+        link(rel="stylesheet" href="styles/normalize.css")
+        link(rel="stylesheet" href="styles/fontawesome.min.css")
+        link(rel="stylesheet" href="styles/solid.min.css")
+        link(rel="stylesheet" href="styles/brands.min.css")
+        link(rel="preconnect" href="https://fonts.googleapis.com")
+        link(href='node_modules/bootstrap/dist/css/bootstrap.min.css' rel='stylesheet')
+        link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+        link(rel="stylesheet" href="my-style.css")
+    body
+        nav#mainNav.navbar.navbar-expand-lg.bg-white.m-2
+            .container-fluid
+                a.navbar-brand
+                    a.navbar-brand.text-gradient(href='#main') Travlog
+                button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarSupportedContent', aria-controls='navbarSupportedContent', aria-expanded='false', aria-label='Toggle navigation')
+                    span.navbar-toggler-icon
+                #navbarSupportedContent.collapse.navbar-collapse
+                    ul.navbar-nav.me-auto.mb-2.mb-lg-0
+                        li.nav-item
+                            a.nav-link.active.text-gray(aria-current='page', href='#') Home
+                        li.nav-item
+                            a.nav-link.text-gray(href='#About-us') About
+                        li.nav-item
+                            a.nav-link.text-gray(href='#destination') Destinations
+                        li.nav-item
+                            a.nav-link.text-gray(href='#Packages') Packages
+                        li.nav-item
+                            a.nav-link.text-gray(href='#Newsletter') Blog
+                        li.nav-item
+                            a.nav-link.text-gray(href='#footer') Contact Us
+                    .d-flex
+                        button.btn.btn-login.text-black.text-decoration-none.rounded-5.me-2.px-5.py-3(type='button') Log In
+                        button.btn.btn-signup.rounded-5.text-white.px-5.py-2(type='button') Sign Up
+
+
+
+
+
+
+
+
+
+

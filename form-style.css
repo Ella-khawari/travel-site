@@ -1,0 +1,123 @@
+@font-face {
+  font-family: "Monday";
+  src: url("styles/fonts/MondayFeelings-7BD2l.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+/*.my-text {
+  height: 100vh;
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px 50px;
+  place-content: center;
+
+}*/
+/*
+h3 {
+  font-family: system-ui, sans-serif;
+  font-size: 4rem;
+  margin:0 auto;
+
+  padding: 0 .1em;
+}*/
+* {
+  box-sizing: border-box;
+  font-family: "Google Sans Flex", "Google Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+  background-color: #fbf6f6;
+}
+
+.card {
+  margin: 8% auto;
+  width: 21%;
+  height: 510px;
+  border: none;
+}
+.card form div {
+  padding: 2px;
+}
+.card form #form2Example33 {
+  background-color: #5D50C6;
+  border: none;
+}
+.card form button {
+  background-color: #5D50C6;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: none;
+  border: none;
+  overflow: hidden;
+  position: relative;
+  z-index: 0;
+  text-decoration: none;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  transition: opacity 0.3s cubic-bezier(0.2, 0, 0.1, 1), transform 0.3s cubic-bezier(0.2, 0, 0.1, 1), box-shadow 0.5s ease, color 0.5s ease, background 0.5s ease;
+  will-change: box-shadow, color, transform, opacity, background;
+  background: #5D50C6;
+  box-shadow: inset 0 0 0 0.1em #5D50C6, 0 0 0 rgba(112.6666666667, 80, 198, 0);
+}
+.card form button:after, .card form button:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 0;
+  right: -50%;
+  left: -50%;
+  height: 0;
+  padding-bottom: 200%;
+  border-radius: 39%;
+  border: unset;
+  transition: transform 0s cubic-bezier(0.2, 0, 0.1, 1) 0.5s, opacity 0.5s cubic-bezier(0.2, 0, 0.1, 1);
+  opacity: 0;
+}
+.card form button:before {
+  transform: translate3d(-10%, 4.8em, 0) rotate(330deg);
+  background: linear-gradient(25deg, rgb(97.1070704023, 80.1923491379, 198.0626508621), rgba(132.3333333333, 80, 198, 0));
+}
+.card form button:after {
+  transform: translate3d(10%, 4.8em, 0) rotate(0deg);
+  background: linear-gradient(70deg, rgba(132.3333333333, 80, 198, 0.5), rgba(112.6666666667, 80, 198, 0));
+}
+.card form button:hover, .card form button:focus {
+  transition: opacity 0.3s cubic-bezier(0.2, 0, 0.1, 1), transform 0.3s cubic-bezier(0.2, 0, 0.1, 1), box-shadow 2s ease, color 1.5s ease, background 1s ease 0.75s;
+  background: rgb(53.1034482759, 43.2413793103, 132.7586206897);
+  box-shadow: inset 0 0 0 0.1em #5D50C6, 0 0 1.75em rgba(132.3333333333, 80, 198, 0.5);
+}
+.card form button:hover:before, .card form button:hover:after, .card form button:focus:before, .card form button:focus:after {
+  transition: transform 2s ease 0s, opacity 0.2s ease;
+  opacity: 1;
+}
+.card form button:hover:before, .card form button:focus:before {
+  transform: translate3d(-10%, -1em, 0) rotate(100deg);
+}
+.card form button:hover:after, .card form button:focus:after {
+  transform: translate3d(10%, -1em, 0) rotate(180deg);
+}
+.card form button {
+  overflow: hidden;
+}
+.card form button:before {
+  background: linear-gradient(25deg, rgba(248, 94, 143.6, 0.95), rgba(248, 94, 143.6, 0.3));
+}
+.card form button:after {
+  background: linear-gradient(70deg, rgb(248, 94, 143.6), rgba(248, 94, 156.4333333333, 0.3));
+}
+.card form p {
+  font-size: 1.1rem;
+}
+.card form a {
+  color: #5D50C6;
+}
+.card form a i {
+  font-size: 1.4rem;
+}
+
+/*# sourceMappingURL=form-style.css.map */

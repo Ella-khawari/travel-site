@@ -1,0 +1,30 @@
+
+<html lang="en">
+  <head>
+    <title>Create Your Own Chatbot</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="styles/fontawesome.min.css"/>
+    <link rel="stylesheet" href="styles/solid.min.css"/>
+    <link rel="stylesheet" href="styles/brands.min.css"/>
+    <link rel="stylesheet" href="bot-styles.css"/>
+  </head>
+  <script src="chat-bot-scripts.js"></script>
+  <script src="node_modules/jquery/dist/jquery.min.js"></script>
+  <body>
+    <div class="card">
+      <div id="header">
+        <h1>Chatter box!</h1>
+      </div>
+      <div id="message-section">
+        <div class="message" id="bot"><span id="bot-response">Hello.. I&apos;m listening! Go on..</span></div>
+      </div>
+      <div id="input-section">
+        <input id="input" type="text" placeholder="Type a message" autocomplete="off" autofocus="autofocus"/>
+        <button class="send" onclick="sendMessage()">
+          <div class="circle"><i class="fa-solid fa-paper-plane"></i></div>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

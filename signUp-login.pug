@@ -1,0 +1,50 @@
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name='viewport' content='width=device-width, initial-scale=1')
+        title Landing Page
+        link(rel="stylesheet" href="styles/normalize.css")
+        link(rel="stylesheet" href="styles/fontawesome.min.css")
+        link(rel="stylesheet" href="styles/solid.min.css")
+        link(rel="stylesheet" href="styles/brands.min.css")
+        link(rel="preconnect" href="https://fonts.googleapis.com")
+        link(rel="stylesheet" href="/node_modules/bxslider/dist/jquery.bxslider.css")
+        link(rel='stylesheet' href='node_modules/bootstrap/dist/css/bootstrap.min.css')
+        link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+        link(rel="stylesheet" href="node_modules/bxslider/dist/jquery.bxslider.min.css")
+        link(rel="stylesheet" href='node_modules/slick-carousel/slick/slick.css')
+        link(rel='stylesheet', href='/node_modules/slick-carousel/slick/slick-theme.css')
+        link(rel="stylesheet" href="form-style.css")
+        link(rel="stylesheet" href="Responsive.css")
+    body
+        .card.p-5.rounded-5
+            form.row.d-flex
+                .col-md-6.mb-4
+                    div(data-mdb-input-init).form-outline
+                        input#form3Example1.form-control(type='text' placeholder='First name')
+                .col-md-6.mb-4
+                    div(data-mdb-input-init).form-outline
+                        input#form3Example2.form-control(type='text' placeholder='Last name')
+                div(data-mdb-input-init).form-outline.mb-4
+                    input#form3Example3.form-control(type='email' placeholder='Email address')
+                div(data-mdb-input-init).form-outline.mb-4
+                    input#form3Example4.form-control(type='password' placeholder='Password')
+                .form-check.d-flex.justify-content-center.mb-4
+                    input#form2Example33.form-check-input.me-2(type='checkbox', value='', checked)
+                    label.form-check-label(for='form2Example33')
+                        | Subscribe to our newsletter
+                button.btn.btn-block.mb-4.text-white(type='submit', data-mdb-button-init, data-mdb-ripple-init)
+                    | Sign up
+                .text-center
+                    p.mb-4 or sign up with:
+                    a.mx-3(href='#')
+                       i.fab.fa-facebook-f
+                    a.mx-3(href='#')
+                       i.fab.fa-google
+                    a.mx-3(href='#')
+                       i.fab.fa-twitter
+                    a.mx-3(href='#')
+                       i.fab.fa-github
+
+
+    script(src='node_modules/bootstrap/dist/js/bootstrap.bundle.min.js')

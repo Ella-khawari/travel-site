@@ -1,0 +1,70 @@
+@font-face {
+  font-family: 'Monday';
+  src: url('styles/fonts/MondayFeelings-7BD2l.ttf')format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+$signup-wave-alpha-before: 0.95;
+$signup-wave-alpha-after: 1;
+@import 'mixins';
+
+*{
+  box-sizing: border-box;
+  font-family: 'Google Sans Flex','Google Sans','Helvetica Neue',sans-serif;
+}
+$main-color: #5D50C6;
+$second-text-color : #7c7c7c;
+$third-text-color : #F85E9F;
+$secondary-btn-color: white;
+$login-text-color: #333;
+$login-hover-color: $third-text-color;
+body{
+  background-color: #fbf6f6;
+}
+.card{
+  margin: 8% auto;
+  width: 21% ;
+  height: 510px;
+  border: none;
+  form {
+    div {
+      padding: 2px;
+    }
+
+    #form2Example33 {
+      background-color: $main-color;
+      border: none;
+    }
+
+    button {
+      background-color: $main-color;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      box-shadow: none;
+      border: none;
+      @include hover-btn($main-color);
+      overflow: hidden;
+
+      &:before {
+        background: linear-gradient(25deg, rgba(adjust-hue($third-text-color, 6), $signup-wave-alpha-before), rgba(adjust-hue($third-text-color, 6), 0.3));
+      }
+
+      &:after {
+        background: linear-gradient(70deg, rgba(adjust-hue($third-text-color, 6), $signup-wave-alpha-after), rgba(adjust-hue($third-text-color, 1), 0.3));
+      }
+
+    }
+
+    p {
+      font-size: 1.1rem;
+    }
+
+    a {
+      color: $main-color;
+
+      i {
+        font-size: 1.4rem;
+      }
+    }
+  }
+}

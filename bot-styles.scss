@@ -1,0 +1,145 @@
+$color_1: #fff;
+$color_2: #000;
+$font-family_1: "Epilogue", sans-serif;
+$font-family_2: "Finger Paint", cursive;
+$background-color_1: white;
+$background-color_2: var(--thumbBG);
+$background-color_3: #fff;
+$background-color_4: #000;
+$main-color: #5D50C6;
+$third-text-color : #F85E9F;
+
+* {
+  font-size: 1.3vw;
+  font-family: $font-family_1;
+  box-sizing: border-box;
+}
+html {
+  --scrollbarbg: #fff;
+  --thumbbg: #90a4ae;
+}
+body {
+  .card {
+    height: 45vw;
+    width: 35vw;
+    background-color: $background-color_1;
+    margin: 3% auto;
+    box-shadow: 0 0 0.9vw 0 #cccccc78;
+    border-radius: 2vw;
+    #header {
+      height: 5vw;
+      background: $main-color;
+      padding: 0vw;
+      border-radius: 2vw 2vw 0 0;
+      h1 {
+        color: $color_1;
+        font-size: 2vw;
+        font-family: $font-family_2;
+        padding: 1vw;
+      }
+    }
+    #message-section {
+      &::-webkit-scrollbar {
+        width: 10px;
+      }
+      height: 32vw;
+      padding: 0 2.5vw;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--thumbBG) var(--scrollbarBG);
+      &::-webkit-scrollbar-track {
+        background: var(--scrollbarBG);
+      }
+      &::-webkit-scrollbar-thumb {
+        background-color: $background-color_2;
+        border-radius: 6px;
+        border: 3px solid var(--scrollbarBG);
+      }
+      #bot {
+        position: relative;
+        bottom: 0;
+        min-height: 1.5vw;
+        border: 0.15vw solid #777;
+        background-color: $background-color_3;
+        border-radius: 0px 1.5vw 1.5vw 1.8vw;
+        padding: 1vw;
+        margin: 1.5vw 0;
+      }
+      #user {
+        position: relative;
+        bottom: 0;
+        min-height: 1.5vw;
+        border: 0.15vw solid #777;
+        background-color: $background-color_3;
+        border-radius: 0px 1.5vw 1.5vw 1.8vw;
+        padding: 1vw;
+        margin: 1.5vw 0;
+        border: 1.5px solid $main-color;
+        border-radius: 1.5vw 0vw 1.5vw 1.8vw;
+        background-color: $main-color;
+        float: right;
+        #user-response {
+          color: $color_1;
+        }
+      }
+      .message {
+        color: $color_2;
+        clear: both;
+        line-height: 1.2vw;
+        font-size: 1.2vw;
+        padding: 8px;
+        position: relative;
+        margin: 8px 0;
+        max-width: fit-content;
+        word-wrap: break-word;
+        z-index: 2;
+      }
+    }
+    #input-section {
+      z-index: 1;
+      padding: 0 2.5vw;
+      display: flex;
+      flex-direction: row;
+      align-items: flex-end;
+      overflow: hidden;
+      height: 6vw;
+      width: 100%;
+      input {
+        color: $color_2;
+        min-width: 0.5vw;
+        outline: none;
+        height:  4.1vw;
+        width: -webkit-fill-available;
+        border: solid  0.1vw;
+        border-radius: 2vw;
+        padding: 0.8vw;
+      }
+    }
+    .send {
+      cursor: pointer;
+      flex: 0 0 auto;
+      margin-left: 0.6vw;
+      padding: 0;
+      position: relative;
+      /* outline: none; */
+      background: transparent;
+      border: 0;
+      outline: none;
+      .circle {
+        position: relative;
+        width: 4vw;
+        height: 4vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        border-radius: 50%;
+        background-color: $main-color;
+        i{
+          color: $color_1;
+          z-index: 5;
+        }
+      }
+    }
+  }
+}
